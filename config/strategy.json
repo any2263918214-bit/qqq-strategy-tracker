@@ -1,0 +1,24 @@
+{
+  "strategy_id": "qqq_dual_entry_ma150_rsi14",
+  "name": "QQQ 双路径入场策略",
+  "symbol": "QQQ",
+  "timeframe": "1d",
+  "enabled": true,
+  "description": "右侧趋势入场：连续两日收盘高于各自MA150且MA150上行；左侧超跌入场：RSI(14)<30；统一离场：连续两日收盘低于各自MA150且当日RSI(14)>30。入场后至少持有至第二个后续交易日收盘。",
+  "indicators": {
+    "trend_ma_period": 150,
+    "rsi_period": 14,
+    "oversold_threshold": 30,
+    "exit_rsi_threshold": 30,
+    "minimum_holding_sessions_after_entry": 2
+  },
+  "entry_rules": {
+    "right_trend": {"operator": "AND", "conditions": ["T_close > T_MA150", "T_minus_1_close > T_minus_1_MA150", "T_MA150 > T_minus_1_MA150"]},
+    "left_oversold": {"operator": "AND", "conditions": ["T_RSI14 < 30"]}
+  },
+  "exit_rules": {
+    "operator": "AND",
+    "conditions": ["T_close < T_MA150", "T_minus_1_close < T_minus_1_MA150", "T_RSI14 > 30", "holding_sessions_after_entry >= 2"],
+    "note": "RSI14 <= 30 时不离场，继续持有，直到 RSI14 > 30 且其余离场条件仍成立。"
+  }
+}
