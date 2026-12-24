@@ -1,0 +1,334 @@
+{
+  "generated_at": "2026-12-24T01:44:31.519377+00:00",
+  "symbol": "QQQ",
+  "bar_date": "2026-12-22",
+  "latest_close": 669.19,
+  "strategy_id": "qqq_dual_entry_ma150_rsi14",
+  "strategy_name": "QQQ \u53cc\u8def\u5f84\u5165\u573a\u7b56\u7565",
+  "status": "FLAT",
+  "reason": "\u5f53\u524d\u672a\u6301\u4ed3\uff0c\u5c1a\u65e0\u5165\u573a\u6761\u4ef6\u89e6\u53d1\u3002",
+  "position": {
+    "in_position": false,
+    "entry_date": null,
+    "entry_price": null,
+    "entry_type": null,
+    "held_sessions_after_entry": null,
+    "minimum_holding_sessions_after_entry": 2
+  },
+  "entry": {
+    "right_trend": {
+      "configured": true,
+      "passed": false,
+      "conditions": [
+        {
+          "label": "T\u65e5\u6536\u76d8 > MA150",
+          "passed": false,
+          "left_value": 669.19,
+          "operator": ">",
+          "right_value": 703.5602
+        },
+        {
+          "label": "T-1\u65e5\u6536\u76d8 > T-1\u65e5MA150",
+          "passed": false,
+          "left_value": 677.99,
+          "operator": ">",
+          "right_value": 703.7577
+        },
+        {
+          "label": "T\u65e5MA150\u659c\u7387\u5411\u4e0a",
+          "passed": false,
+          "left_value": 703.5602,
+          "operator": ">",
+          "right_value": 703.7577
+        }
+      ]
+    },
+    "left_oversold": {
+      "configured": true,
+      "passed": false,
+      "conditions": [
+        {
+          "label": "T\u65e5 RSI(14) < 30",
+          "passed": false,
+          "left_value": 53.3565,
+          "operator": "<",
+          "right_value": 30.0
+        }
+      ]
+    }
+  },
+  "exit": {
+    "configured": true,
+    "passed": true,
+    "conditions": [
+      {
+        "label": "T\u65e5\u6536\u76d8 < T\u65e5MA150",
+        "passed": true,
+        "left_value": 669.19,
+        "operator": "<",
+        "right_value": 703.5602
+      },
+      {
+        "label": "T-1\u65e5\u6536\u76d8 < T-1\u65e5MA150",
+        "passed": true,
+        "left_value": 677.99,
+        "operator": "<",
+        "right_value": 703.7577
+      },
+      {
+        "label": "T\u65e5 RSI(14) > 30\uff08\u5426\u5219\u7ee7\u7eed\u6301\u6709\uff09",
+        "passed": true,
+        "left_value": 53.3565,
+        "operator": ">",
+        "right_value": 30.0
+      }
+    ]
+  },
+  "last_event": {
+    "type": "SELL",
+    "date": "2026-11-24",
+    "price": 636.9883422851562,
+    "reason": "\u8fde\u7eed\u4e24\u65e5\u6536\u76d8\u4f4e\u4e8e\u5404\u81eaMA150\uff0c\u4e14T\u65e5RSI(14)>30\uff1b\u5df2\u6ee1\u8db3\u6700\u77ed\u6301\u6709\u671f\u3002"
+  },
+  "event_history": [
+    {
+      "type": "BUY",
+      "date": "2024-08-01",
+      "price": 453.6242980957031,
+      "entry_type": "RIGHT_TREND",
+      "reason": "RIGHT_TREND"
+    },
+    {
+      "type": "SELL",
+      "date": "2024-08-06",
+      "price": 433.75860595703125,
+      "reason": "\u8fde\u7eed\u4e24\u65e5\u6536\u76d8\u4f4e\u4e8e\u5404\u81eaMA150\uff0c\u4e14T\u65e5RSI(14)>30\uff1b\u5df2\u6ee1\u8db3\u6700\u77ed\u6301\u6709\u671f\u3002"
+    },
+    {
+      "type": "BUY",
+      "date": "2024-08-09",
+      "price": 444.4957275390625,
+      "entry_type": "RIGHT_TREND",
+      "reason": "RIGHT_TREND"
+    },
+    {
+      "type": "SELL",
+      "date": "2025-03-04",
+      "price": 490.5198974609375,
+      "reason": "\u8fde\u7eed\u4e24\u65e5\u6536\u76d8\u4f4e\u4e8e\u5404\u81eaMA150\uff0c\u4e14T\u65e5RSI(14)>30\uff1b\u5df2\u6ee1\u8db3\u6700\u77ed\u6301\u6709\u671f\u3002"
+    },
+    {
+      "type": "BUY",
+      "date": "2025-03-10",
+      "price": 467.93157958984375,
+      "entry_type": "LEFT_OVERSOLD",
+      "reason": "LEFT_OVERSOLD"
+    },
+    {
+      "type": "SELL",
+      "date": "2025-03-12",
+      "price": 472.0790710449219,
+      "reason": "\u8fde\u7eed\u4e24\u65e5\u6536\u76d8\u4f4e\u4e8e\u5404\u81eaMA150\uff0c\u4e14T\u65e5RSI(14)>30\uff1b\u5df2\u6ee1\u8db3\u6700\u77ed\u6301\u6709\u671f\u3002"
+    },
+    {
+      "type": "BUY",
+      "date": "2025-03-13",
+      "price": 463.58612060546875,
+      "entry_type": "LEFT_OVERSOLD",
+      "reason": "LEFT_OVERSOLD"
+    },
+    {
+      "type": "SELL",
+      "date": "2025-03-17",
+      "price": 477.8696594238281,
+      "reason": "\u8fde\u7eed\u4e24\u65e5\u6536\u76d8\u4f4e\u4e8e\u5404\u81eaMA150\uff0c\u4e14T\u65e5RSI(14)>30\uff1b\u5df2\u6ee1\u8db3\u6700\u77ed\u6301\u6709\u671f\u3002"
+    },
+    {
+      "type": "BUY",
+      "date": "2025-04-04",
+      "price": 419.0036315917969,
+      "entry_type": "LEFT_OVERSOLD",
+      "reason": "LEFT_OVERSOLD"
+    },
+    {
+      "type": "SELL",
+      "date": "2025-04-09",
+      "price": 461.9577331542969,
+      "reason": "\u8fde\u7eed\u4e24\u65e5\u6536\u76d8\u4f4e\u4e8e\u5404\u81eaMA150\uff0c\u4e14T\u65e5RSI(14)>30\uff1b\u5df2\u6ee1\u8db3\u6700\u77ed\u6301\u6709\u671f\u3002"
+    },
+    {
+      "type": "BUY",
+      "date": "2025-05-13",
+      "price": 511.11749267578125,
+      "entry_type": "RIGHT_TREND",
+      "reason": "RIGHT_TREND"
+    },
+    {
+      "type": "SELL",
+      "date": "2026-03-13",
+      "price": 590.6739501953125,
+      "reason": "\u8fde\u7eed\u4e24\u65e5\u6536\u76d8\u4f4e\u4e8e\u5404\u81eaMA150\uff0c\u4e14T\u65e5RSI(14)>30\uff1b\u5df2\u6ee1\u8db3\u6700\u77ed\u6301\u6709\u671f\u3002"
+    },
+    {
+      "type": "BUY",
+      "date": "2026-03-30",
+      "price": 556.1161499023438,
+      "entry_type": "LEFT_OVERSOLD",
+      "reason": "LEFT_OVERSOLD"
+    },
+    {
+      "type": "SELL",
+      "date": "2026-04-01",
+      "price": 582.0452270507812,
+      "reason": "\u8fde\u7eed\u4e24\u65e5\u6536\u76d8\u4f4e\u4e8e\u5404\u81eaMA150\uff0c\u4e14T\u65e5RSI(14)>30\uff1b\u5df2\u6ee1\u8db3\u6700\u77ed\u6301\u6709\u671f\u3002"
+    },
+    {
+      "type": "BUY",
+      "date": "2026-04-09",
+      "price": 607.824951171875,
+      "entry_type": "RIGHT_TREND",
+      "reason": "RIGHT_TREND"
+    },
+    {
+      "type": "SELL",
+      "date": "2026-11-02",
+      "price": 679.9035034179688,
+      "reason": "\u8fde\u7eed\u4e24\u65e5\u6536\u76d8\u4f4e\u4e8e\u5404\u81eaMA150\uff0c\u4e14T\u65e5RSI(14)>30\uff1b\u5df2\u6ee1\u8db3\u6700\u77ed\u6301\u6709\u671f\u3002"
+    },
+    {
+      "type": "BUY",
+      "date": "2026-11-05",
+      "price": 645.9227294921875,
+      "entry_type": "LEFT_OVERSOLD",
+      "reason": "LEFT_OVERSOLD"
+    },
+    {
+      "type": "SELL",
+      "date": "2026-11-09",
+      "price": 678.1664428710938,
+      "reason": "\u8fde\u7eed\u4e24\u65e5\u6536\u76d8\u4f4e\u4e8e\u5404\u81eaMA150\uff0c\u4e14T\u65e5RSI(14)>30\uff1b\u5df2\u6ee1\u8db3\u6700\u77ed\u6301\u6709\u671f\u3002"
+    },
+    {
+      "type": "BUY",
+      "date": "2026-11-20",
+      "price": 607.3900146484375,
+      "entry_type": "LEFT_OVERSOLD",
+      "reason": "LEFT_OVERSOLD"
+    },
+    {
+      "type": "SELL",
+      "date": "2026-11-24",
+      "price": 636.9883422851562,
+      "reason": "\u8fde\u7eed\u4e24\u65e5\u6536\u76d8\u4f4e\u4e8e\u5404\u81eaMA150\uff0c\u4e14T\u65e5RSI(14)>30\uff1b\u5df2\u6ee1\u8db3\u6700\u77ed\u6301\u6709\u671f\u3002"
+    }
+  ],
+  "backtest": {
+    "closed_trades": 10,
+    "wins": 9,
+    "losses": 1,
+    "win_rate_pct": 90.0,
+    "average_return_pct": 6.2145,
+    "compounded_return_pct": 80.2365,
+    "max_drawdown_pct": -4.3793,
+    "average_holding_sessions": 50.8,
+    "open_position_unrealized_return_pct": null,
+    "closed_trade_details": [
+      {
+        "entry_date": "2024-08-01",
+        "exit_date": "2024-08-06",
+        "entry_price": 453.6243,
+        "exit_price": 433.7586,
+        "entry_type": "RIGHT_TREND",
+        "return_pct": -4.3793,
+        "holding_sessions": 3
+      },
+      {
+        "entry_date": "2024-08-09",
+        "exit_date": "2025-03-04",
+        "entry_price": 444.4957,
+        "exit_price": 490.5199,
+        "entry_type": "RIGHT_TREND",
+        "return_pct": 10.3542,
+        "holding_sessions": 140
+      },
+      {
+        "entry_date": "2025-03-10",
+        "exit_date": "2025-03-12",
+        "entry_price": 467.9316,
+        "exit_price": 472.0791,
+        "entry_type": "LEFT_OVERSOLD",
+        "return_pct": 0.8863,
+        "holding_sessions": 2
+      },
+      {
+        "entry_date": "2025-03-13",
+        "exit_date": "2025-03-17",
+        "entry_price": 463.5861,
+        "exit_price": 477.8697,
+        "entry_type": "LEFT_OVERSOLD",
+        "return_pct": 3.0811,
+        "holding_sessions": 2
+      },
+      {
+        "entry_date": "2025-04-04",
+        "exit_date": "2025-04-09",
+        "entry_price": 419.0036,
+        "exit_price": 461.9577,
+        "entry_type": "LEFT_OVERSOLD",
+        "return_pct": 10.2515,
+        "holding_sessions": 3
+      },
+      {
+        "entry_date": "2025-05-13",
+        "exit_date": "2026-03-13",
+        "entry_price": 511.1175,
+        "exit_price": 590.674,
+        "entry_type": "RIGHT_TREND",
+        "return_pct": 15.5652,
+        "holding_sessions": 209
+      },
+      {
+        "entry_date": "2026-03-30",
+        "exit_date": "2026-04-01",
+        "entry_price": 556.1161,
+        "exit_price": 582.0452,
+        "entry_type": "LEFT_OVERSOLD",
+        "return_pct": 4.6625,
+        "holding_sessions": 2
+      },
+      {
+        "entry_date": "2026-04-09",
+        "exit_date": "2026-11-02",
+        "entry_price": 607.825,
+        "exit_price": 679.9035,
+        "entry_type": "RIGHT_TREND",
+        "return_pct": 11.8584,
+        "holding_sessions": 143
+      },
+      {
+        "entry_date": "2026-11-05",
+        "exit_date": "2026-11-09",
+        "entry_price": 645.9227,
+        "exit_price": 678.1664,
+        "entry_type": "LEFT_OVERSOLD",
+        "return_pct": 4.9919,
+        "holding_sessions": 2
+      },
+      {
+        "entry_date": "2026-11-20",
+        "exit_date": "2026-11-24",
+        "entry_price": 607.39,
+        "exit_price": 636.9883,
+        "entry_type": "LEFT_OVERSOLD",
+        "return_pct": 4.873,
+        "holding_sessions": 2
+      }
+    ],
+    "methodology": "Signal-close fills; no fees, slippage, taxes, dividends, or partial fills. Historical replay starts at the available 3-year data window."
+  },
+  "indicators": {
+    "ma150": 703.5602,
+    "ma150_previous": 703.7577,
+    "rsi14": 53.3565
+  }
+}
