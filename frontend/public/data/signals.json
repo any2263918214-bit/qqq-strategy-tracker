@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T03:55:23.970005+00:00",
+  "generated_at": "2026-12-30T02:05:37.571920+00:00",
   "symbol": "QQQ",
   "bar_date": "2026-12-28",
   "latest_close": 678.67,
@@ -101,7 +101,7 @@
     {
       "type": "SELL",
       "date": "2025-03-04",
-      "price": 490.5198669433594,
+      "price": 490.5198974609375,
       "reason": "\u8fde\u7eed\u4e24\u65e5\u6536\u76d8\u4f4e\u4e8e\u5404\u81eaMA150\uff0c\u4e14T\u65e5RSI(14)>30\uff1b\u5df2\u6ee1\u8db3\u6700\u77ed\u6301\u6709\u671f\u3002"
     },
     {
@@ -127,7 +127,7 @@
     {
       "type": "SELL",
       "date": "2025-03-17",
-      "price": 477.8696594238281,
+      "price": 477.8695983886719,
       "reason": "\u8fde\u7eed\u4e24\u65e5\u6536\u76d8\u4f4e\u4e8e\u5404\u81eaMA150\uff0c\u4e14T\u65e5RSI(14)>30\uff1b\u5df2\u6ee1\u8db3\u6700\u77ed\u6301\u6709\u671f\u3002"
     },
     {
@@ -140,13 +140,13 @@
     {
       "type": "SELL",
       "date": "2025-04-09",
-      "price": 461.95770263671875,
+      "price": 461.9577331542969,
       "reason": "\u8fde\u7eed\u4e24\u65e5\u6536\u76d8\u4f4e\u4e8e\u5404\u81eaMA150\uff0c\u4e14T\u65e5RSI(14)>30\uff1b\u5df2\u6ee1\u8db3\u6700\u77ed\u6301\u6709\u671f\u3002"
     },
     {
       "type": "BUY",
       "date": "2025-05-13",
-      "price": 511.1175537109375,
+      "price": 511.11761474609375,
       "entry_type": "RIGHT_TREND",
       "reason": "RIGHT_TREND"
     },
@@ -172,7 +172,7 @@
     {
       "type": "BUY",
       "date": "2026-04-09",
-      "price": 607.8248901367188,
+      "price": 607.824951171875,
       "entry_type": "RIGHT_TREND",
       "reason": "RIGHT_TREND"
     },
@@ -215,7 +215,7 @@
     "losses": 0,
     "win_rate_pct": 100.0,
     "average_return_pct": 7.3916,
-    "compounded_return_pct": 88.4913,
+    "compounded_return_pct": 88.4911,
     "max_drawdown_pct": 0.0,
     "average_holding_sessions": 56.11,
     "open_position_unrealized_return_pct": null,
@@ -242,7 +242,7 @@
         "entry_date": "2025-03-13",
         "exit_date": "2025-03-17",
         "entry_price": 463.5861,
-        "exit_price": 477.8697,
+        "exit_price": 477.8696,
         "entry_type": "LEFT_OVERSOLD",
         "return_pct": 3.0811,
         "holding_sessions": 2
@@ -277,10 +277,10 @@
       {
         "entry_date": "2026-04-09",
         "exit_date": "2026-11-02",
-        "entry_price": 607.8249,
+        "entry_price": 607.825,
         "exit_price": 679.9035,
         "entry_type": "RIGHT_TREND",
-        "return_pct": 11.8585,
+        "return_pct": 11.8584,
         "holding_sessions": 143
       },
       {
