@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-30T02:05:37.571920+00:00",
+  "generated_at": "2026-12-31T01:52:24.133054+00:00",
   "symbol": "QQQ",
-  "bar_date": "2026-12-28",
-  "latest_close": 678.67,
+  "bar_date": "2026-12-29",
+  "latest_close": 674.72,
   "strategy_id": "qqq_dual_entry_ma150_rsi14",
   "strategy_name": "QQQ \u53cc\u8def\u5f84\u5165\u573a\u7b56\u7565",
   "status": "FLAT",
@@ -23,23 +23,23 @@
         {
           "label": "T\u65e5\u6536\u76d8 > MA150",
           "passed": false,
+          "left_value": 674.72,
+          "operator": ">",
+          "right_value": 702.5413
+        },
+        {
+          "label": "T-1\u65e5\u6536\u76d8 > T-1\u65e5MA150",
+          "passed": false,
           "left_value": 678.67,
           "operator": ">",
           "right_value": 702.8928
         },
         {
-          "label": "T-1\u65e5\u6536\u76d8 > T-1\u65e5MA150",
-          "passed": false,
-          "left_value": 680.84,
-          "operator": ">",
-          "right_value": 703.1334
-        },
-        {
           "label": "T\u65e5MA150\u659c\u7387\u5411\u4e0a",
           "passed": false,
-          "left_value": 702.8928,
+          "left_value": 702.5413,
           "operator": ">",
-          "right_value": 703.1334
+          "right_value": 702.8928
         }
       ]
     },
@@ -50,7 +50,7 @@
         {
           "label": "T\u65e5 RSI(14) < 30",
           "passed": false,
-          "left_value": 55.9843,
+          "left_value": 54.3155,
           "operator": "<",
           "right_value": 30.0
         }
@@ -64,21 +64,21 @@
       {
         "label": "T\u65e5\u6536\u76d8 < T\u65e5MA150",
         "passed": true,
+        "left_value": 674.72,
+        "operator": "<",
+        "right_value": 702.5413
+      },
+      {
+        "label": "T-1\u65e5\u6536\u76d8 < T-1\u65e5MA150",
+        "passed": true,
         "left_value": 678.67,
         "operator": "<",
         "right_value": 702.8928
       },
       {
-        "label": "T-1\u65e5\u6536\u76d8 < T-1\u65e5MA150",
-        "passed": true,
-        "left_value": 680.84,
-        "operator": "<",
-        "right_value": 703.1334
-      },
-      {
         "label": "T\u65e5 RSI(14) > 30\uff08\u5426\u5219\u7ee7\u7eed\u6301\u6709\uff09",
         "passed": true,
-        "left_value": 55.9843,
+        "left_value": 54.3155,
         "operator": ">",
         "right_value": 30.0
       }
@@ -94,7 +94,7 @@
     {
       "type": "BUY",
       "date": "2024-08-09",
-      "price": 444.4957275390625,
+      "price": 444.4956970214844,
       "entry_type": "RIGHT_TREND",
       "reason": "RIGHT_TREND"
     },
@@ -107,14 +107,14 @@
     {
       "type": "BUY",
       "date": "2025-03-10",
-      "price": 467.93157958984375,
+      "price": 467.9315490722656,
       "entry_type": "LEFT_OVERSOLD",
       "reason": "LEFT_OVERSOLD"
     },
     {
       "type": "SELL",
       "date": "2025-03-12",
-      "price": 472.07904052734375,
+      "price": 472.0790100097656,
       "reason": "\u8fde\u7eed\u4e24\u65e5\u6536\u76d8\u4f4e\u4e8e\u5404\u81eaMA150\uff0c\u4e14T\u65e5RSI(14)>30\uff1b\u5df2\u6ee1\u8db3\u6700\u77ed\u6301\u6709\u671f\u3002"
     },
     {
@@ -133,20 +133,20 @@
     {
       "type": "BUY",
       "date": "2025-04-04",
-      "price": 419.00360107421875,
+      "price": 419.0036315917969,
       "entry_type": "LEFT_OVERSOLD",
       "reason": "LEFT_OVERSOLD"
     },
     {
       "type": "SELL",
       "date": "2025-04-09",
-      "price": 461.9577331542969,
+      "price": 461.957763671875,
       "reason": "\u8fde\u7eed\u4e24\u65e5\u6536\u76d8\u4f4e\u4e8e\u5404\u81eaMA150\uff0c\u4e14T\u65e5RSI(14)>30\uff1b\u5df2\u6ee1\u8db3\u6700\u77ed\u6301\u6709\u671f\u3002"
     },
     {
       "type": "BUY",
       "date": "2025-05-13",
-      "price": 511.11761474609375,
+      "price": 511.1175842285156,
       "entry_type": "RIGHT_TREND",
       "reason": "RIGHT_TREND"
     },
@@ -159,20 +159,20 @@
     {
       "type": "BUY",
       "date": "2026-03-30",
-      "price": 556.1162109375,
+      "price": 556.1161499023438,
       "entry_type": "LEFT_OVERSOLD",
       "reason": "LEFT_OVERSOLD"
     },
     {
       "type": "SELL",
       "date": "2026-04-01",
-      "price": 582.0452270507812,
+      "price": 582.0452880859375,
       "reason": "\u8fde\u7eed\u4e24\u65e5\u6536\u76d8\u4f4e\u4e8e\u5404\u81eaMA150\uff0c\u4e14T\u65e5RSI(14)>30\uff1b\u5df2\u6ee1\u8db3\u6700\u77ed\u6301\u6709\u671f\u3002"
     },
     {
       "type": "BUY",
       "date": "2026-04-09",
-      "price": 607.824951171875,
+      "price": 607.8250122070312,
       "entry_type": "RIGHT_TREND",
       "reason": "RIGHT_TREND"
     },
@@ -215,7 +215,7 @@
     "losses": 0,
     "win_rate_pct": 100.0,
     "average_return_pct": 7.3916,
-    "compounded_return_pct": 88.4911,
+    "compounded_return_pct": 88.4913,
     "max_drawdown_pct": 0.0,
     "average_holding_sessions": 56.11,
     "open_position_unrealized_return_pct": null,
@@ -226,13 +226,13 @@
         "entry_price": 444.4957,
         "exit_price": 490.5199,
         "entry_type": "RIGHT_TREND",
-        "return_pct": 10.3542,
+        "return_pct": 10.3543,
         "holding_sessions": 140
       },
       {
         "entry_date": "2025-03-10",
         "exit_date": "2025-03-12",
-        "entry_price": 467.9316,
+        "entry_price": 467.9315,
         "exit_price": 472.079,
         "entry_type": "LEFT_OVERSOLD",
         "return_pct": 0.8863,
@@ -251,7 +251,7 @@
         "entry_date": "2025-04-04",
         "exit_date": "2025-04-09",
         "entry_price": 419.0036,
-        "exit_price": 461.9577,
+        "exit_price": 461.9578,
         "entry_type": "LEFT_OVERSOLD",
         "return_pct": 10.2515,
         "holding_sessions": 3
@@ -268,8 +268,8 @@
       {
         "entry_date": "2026-03-30",
         "exit_date": "2026-04-01",
-        "entry_price": 556.1162,
-        "exit_price": 582.0452,
+        "entry_price": 556.1161,
+        "exit_price": 582.0453,
         "entry_type": "LEFT_OVERSOLD",
         "return_pct": 4.6625,
         "holding_sessions": 2
@@ -305,8 +305,8 @@
     "methodology": "Signal-close fills; no fees, slippage, taxes, dividends, or partial fills. Historical replay starts at the available 3-year data window."
   },
   "indicators": {
-    "ma150": 702.8928,
-    "ma150_previous": 703.1334,
-    "rsi14": 55.9843
+    "ma150": 702.5413,
+    "ma150_previous": 702.8928,
+    "rsi14": 54.3155
   }
 }
