@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-31T01:52:24.133054+00:00",
+  "generated_at": "2027-01-01T02:00:28.417711+00:00",
   "symbol": "QQQ",
-  "bar_date": "2026-12-29",
-  "latest_close": 674.72,
+  "bar_date": "2026-12-30",
+  "latest_close": 669.63,
   "strategy_id": "qqq_dual_entry_ma150_rsi14",
   "strategy_name": "QQQ \u53cc\u8def\u5f84\u5165\u573a\u7b56\u7565",
   "status": "FLAT",
@@ -23,23 +23,23 @@
         {
           "label": "T\u65e5\u6536\u76d8 > MA150",
           "passed": false,
+          "left_value": 669.63,
+          "operator": ">",
+          "right_value": 702.1613
+        },
+        {
+          "label": "T-1\u65e5\u6536\u76d8 > T-1\u65e5MA150",
+          "passed": false,
           "left_value": 674.72,
           "operator": ">",
           "right_value": 702.5413
         },
         {
-          "label": "T-1\u65e5\u6536\u76d8 > T-1\u65e5MA150",
-          "passed": false,
-          "left_value": 678.67,
-          "operator": ">",
-          "right_value": 702.8928
-        },
-        {
           "label": "T\u65e5MA150\u659c\u7387\u5411\u4e0a",
           "passed": false,
-          "left_value": 702.5413,
+          "left_value": 702.1613,
           "operator": ">",
-          "right_value": 702.8928
+          "right_value": 702.5413
         }
       ]
     },
@@ -50,7 +50,7 @@
         {
           "label": "T\u65e5 RSI(14) < 30",
           "passed": false,
-          "left_value": 54.3155,
+          "left_value": 52.158,
           "operator": "<",
           "right_value": 30.0
         }
@@ -64,21 +64,21 @@
       {
         "label": "T\u65e5\u6536\u76d8 < T\u65e5MA150",
         "passed": true,
+        "left_value": 669.63,
+        "operator": "<",
+        "right_value": 702.1613
+      },
+      {
+        "label": "T-1\u65e5\u6536\u76d8 < T-1\u65e5MA150",
+        "passed": true,
         "left_value": 674.72,
         "operator": "<",
         "right_value": 702.5413
       },
       {
-        "label": "T-1\u65e5\u6536\u76d8 < T-1\u65e5MA150",
-        "passed": true,
-        "left_value": 678.67,
-        "operator": "<",
-        "right_value": 702.8928
-      },
-      {
         "label": "T\u65e5 RSI(14) > 30\uff08\u5426\u5219\u7ee7\u7eed\u6301\u6709\uff09",
         "passed": true,
-        "left_value": 54.3155,
+        "left_value": 52.158,
         "operator": ">",
         "right_value": 30.0
       }
@@ -94,20 +94,20 @@
     {
       "type": "BUY",
       "date": "2024-08-09",
-      "price": 444.4956970214844,
+      "price": 444.4957580566406,
       "entry_type": "RIGHT_TREND",
       "reason": "RIGHT_TREND"
     },
     {
       "type": "SELL",
       "date": "2025-03-04",
-      "price": 490.5198974609375,
+      "price": 490.5198669433594,
       "reason": "\u8fde\u7eed\u4e24\u65e5\u6536\u76d8\u4f4e\u4e8e\u5404\u81eaMA150\uff0c\u4e14T\u65e5RSI(14)>30\uff1b\u5df2\u6ee1\u8db3\u6700\u77ed\u6301\u6709\u671f\u3002"
     },
     {
       "type": "BUY",
       "date": "2025-03-10",
-      "price": 467.9315490722656,
+      "price": 467.931640625,
       "entry_type": "LEFT_OVERSOLD",
       "reason": "LEFT_OVERSOLD"
     },
@@ -120,20 +120,20 @@
     {
       "type": "BUY",
       "date": "2025-03-13",
-      "price": 463.58612060546875,
+      "price": 463.5860900878906,
       "entry_type": "LEFT_OVERSOLD",
       "reason": "LEFT_OVERSOLD"
     },
     {
       "type": "SELL",
       "date": "2025-03-17",
-      "price": 477.8695983886719,
+      "price": 477.86962890625,
       "reason": "\u8fde\u7eed\u4e24\u65e5\u6536\u76d8\u4f4e\u4e8e\u5404\u81eaMA150\uff0c\u4e14T\u65e5RSI(14)>30\uff1b\u5df2\u6ee1\u8db3\u6700\u77ed\u6301\u6709\u671f\u3002"
     },
     {
       "type": "BUY",
       "date": "2025-04-04",
-      "price": 419.0036315917969,
+      "price": 419.00360107421875,
       "entry_type": "LEFT_OVERSOLD",
       "reason": "LEFT_OVERSOLD"
     },
@@ -146,7 +146,7 @@
     {
       "type": "BUY",
       "date": "2025-05-13",
-      "price": 511.1175842285156,
+      "price": 511.11761474609375,
       "entry_type": "RIGHT_TREND",
       "reason": "RIGHT_TREND"
     },
@@ -166,13 +166,13 @@
     {
       "type": "SELL",
       "date": "2026-04-01",
-      "price": 582.0452880859375,
+      "price": 582.0452270507812,
       "reason": "\u8fde\u7eed\u4e24\u65e5\u6536\u76d8\u4f4e\u4e8e\u5404\u81eaMA150\uff0c\u4e14T\u65e5RSI(14)>30\uff1b\u5df2\u6ee1\u8db3\u6700\u77ed\u6301\u6709\u671f\u3002"
     },
     {
       "type": "BUY",
       "date": "2026-04-09",
-      "price": 607.8250122070312,
+      "price": 607.824951171875,
       "entry_type": "RIGHT_TREND",
       "reason": "RIGHT_TREND"
     },
@@ -215,7 +215,7 @@
     "losses": 0,
     "win_rate_pct": 100.0,
     "average_return_pct": 7.3916,
-    "compounded_return_pct": 88.4913,
+    "compounded_return_pct": 88.4911,
     "max_drawdown_pct": 0.0,
     "average_holding_sessions": 56.11,
     "open_position_unrealized_return_pct": null,
@@ -223,16 +223,16 @@
       {
         "entry_date": "2024-08-09",
         "exit_date": "2025-03-04",
-        "entry_price": 444.4957,
+        "entry_price": 444.4958,
         "exit_price": 490.5199,
         "entry_type": "RIGHT_TREND",
-        "return_pct": 10.3543,
+        "return_pct": 10.3542,
         "holding_sessions": 140
       },
       {
         "entry_date": "2025-03-10",
         "exit_date": "2025-03-12",
-        "entry_price": 467.9315,
+        "entry_price": 467.9316,
         "exit_price": 472.079,
         "entry_type": "LEFT_OVERSOLD",
         "return_pct": 0.8863,
@@ -269,7 +269,7 @@
         "entry_date": "2026-03-30",
         "exit_date": "2026-04-01",
         "entry_price": 556.1161,
-        "exit_price": 582.0453,
+        "exit_price": 582.0452,
         "entry_type": "LEFT_OVERSOLD",
         "return_pct": 4.6625,
         "holding_sessions": 2
@@ -305,8 +305,8 @@
     "methodology": "Signal-close fills; no fees, slippage, taxes, dividends, or partial fills. Historical replay starts at the available 3-year data window."
   },
   "indicators": {
-    "ma150": 702.5413,
-    "ma150_previous": 702.8928,
-    "rsi14": 54.3155
+    "ma150": 702.1613,
+    "ma150_previous": 702.5413,
+    "rsi14": 52.158
   }
 }
